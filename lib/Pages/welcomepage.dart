@@ -1,11 +1,11 @@
-import 'package:flutter/cupertino.dart';
+
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:lessonflutter3/Pages/LogIn.dart';
 import 'package:lessonflutter3/Pages/SignUpPage.dart';
 
-class welcomepage extends StatelessWidget {
-  const welcomepage({super.key});
+class Welcomepage extends StatelessWidget {
+  const Welcomepage({super.key});
 
   @override
   Widget build(BuildContext context) {
